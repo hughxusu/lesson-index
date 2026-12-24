@@ -100,4 +100,4 @@
 
 ## 资源下载
 
-[PPT模版下载](https://resource-443.webvpn.ncut.edu.cn/asset/#/share?shareId=89a08b49ae3ee890357ed6634c1de7fd)
+[北方工业大学PPT模版](https://pan.baidu.com/s/1NFHZqvCgEigRW4RU4ApwBg) 提取码: srj4 
